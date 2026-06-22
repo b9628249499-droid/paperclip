@@ -7,6 +7,8 @@ drizzle/meta/
 coverage/
 .DS_Store
 data/
+!.claude/skills/ui-ux-pro-max/data/
+!.claude/skills/ui-ux-pro-max/data/**
 .paperclip/
 .pnpm-store/
 tmp-*
